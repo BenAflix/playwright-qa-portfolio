@@ -1,3 +1,4 @@
+[![Playwright Tests](https://github.com/BenAflix/playwright-qa-portfolio/actions/workflows/playwright.yml/badge.svg)](https://github.com/BenAflix/playwright-qa-portfolio/actions/workflows/playwright.yml)
 
 # Playwright QA Automation Portfolio
 
@@ -98,7 +99,7 @@ playwright-qa-portfolio/
 Clone the repository:
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/BenAflix/playwright-qa-portfolio.git
 cd playwright-qa-portfolio
 ```
 
